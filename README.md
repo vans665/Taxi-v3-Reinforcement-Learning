@@ -1,7 +1,5 @@
 # Analysis of Reinforcement Learning Algorithms in Taxi-v3
 
-**Author:** Vanshika Bansal  
-**Report date:** January 16, 2025
 
 ## Overview
 
